@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "src\\Acme.BookStore.Blazor\\Acme.BookStore.Blazor.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "src\\Acme.BookStore.HttpApi.Host\\Acme.BookStore.HttpApi.Host.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
